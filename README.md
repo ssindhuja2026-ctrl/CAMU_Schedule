@@ -154,7 +154,8 @@ Publish the website in the LocalHost.
 </html>
 
 ## OUTPUT:
-CAMU_Schedule/Screenshot 2026-12-07 232020.png
+<img width="1908" height="1007" alt="Screenshot 2026-12-07 232020" src="https://github.com/user-attachments/assets/67f1ffcc-4af4-4b30-a6c4-87e4f4fd7953" />
+
 
 
 ## RESULT:
