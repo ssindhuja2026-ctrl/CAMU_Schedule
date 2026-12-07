@@ -154,7 +154,7 @@ Publish the website in the LocalHost.
 </html>
 
 ## OUTPUT:
-CAMU_Schedule/Screenshot 2026-12-07 232020.png
+![OUTPUT](Screenshot%202026-12-07%20232743.png)
 
 
 ## RESULT:
